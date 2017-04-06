@@ -1,7 +1,7 @@
 Página do redmine: http://lim.di.uminho.pt/
 
-                                            Jogo do tipo Coffeebreak Roguelike
-                               Laboratório de Algoritmia 1/Laboratórios de Informática II
+                            Jogo do tipo Coffeebreak Roguelike
+                 Laboratório de Algoritmia 1/Laboratórios de Informática II
   Introdução
 
   O projeto deste ano consiste em implementar um jogo do tipo Roguelike. Os Roguelikes são
