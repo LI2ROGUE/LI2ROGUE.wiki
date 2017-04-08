@@ -1,4 +1,4 @@
-Página do redmine: http://lim.di.uminho.pt/
+Link da redmine: http://lim.di.uminho.pt/
 
                             Jogo do tipo Coffeebreak Roguelike
                  Laboratório de Algoritmia 1/Laboratórios de Informática II
